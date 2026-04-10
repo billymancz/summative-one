@@ -3,7 +3,7 @@ def fizzbuzz(n):
         return "FizzBuzz"
     elif n % 3 == 0:
         return "Fizz"
-    elif n % 5 == 0:
+    elif n % 7 == 0:
         return "Buzz"
     else:
         return str(n)
